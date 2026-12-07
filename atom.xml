@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh_CN">
+  <title>Koreyoshi</title>
+  <subtitle>胶片 · 乐声 · 弯道</subtitle>
+  <link href="https://koreyoshie.github.io/koreyoshi-notes/" rel="alternate" type="text/html"/>
+  <link href="https://koreyoshie.github.io/koreyoshi-notes/atom.xml" rel="self" type="application/atom+xml"/>
+  <id>https://koreyoshie.github.io/koreyoshi-notes/</id>
+  <updated>2026-12-08T00:00:00.000Z</updated>
+  <entry>
+    <title>先从一间排练室说起</title>
+    <link href="https://koreyoshie.github.io/koreyoshi-notes/posts/start-here/" rel="alternate" type="text/html"/>
+    <id>https://koreyoshie.github.io/koreyoshi-notes/posts/start-here/</id>
+    <published>2026-12-08T00:00:00.000Z</published>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <summary>这个站的起点是一间傍晚还亮着灯的排练室。关于我会在这里写什么。</summary>
+    <content type="html"><![CDATA[<p>把这个站想成排练结束后还没锁门的房间。一个人可以看完一页笔记，或戴上耳机听半分钟，再出门。首页的文章可以慢慢翻，右侧的小角色 Nami 也藏着几句关于这间房的闲话。</p>
+<p>这里会写拍照时怎么观察光，听见一首歌哪一秒突然停下来，或是模拟赛车里一条弯线为什么总走不顺。我也喜欢从零搭电脑、拼模型，让一个零件终于和另一个零件对得上。</p>
+<p>如果想直接出门，可以从 <a href="https://koreyoshie.github.io/networking-profile/" data-content-link-kind="internal">Somewhere on Film</a> 开始。那里的海岸、站台和雨夜小店都可以拍照，照片会留在你的浏览器里。</p>]]></content>
+    <author><name>Koreyoshi</name></author>
+    <category term="随笔"/>
+  </entry>
+  <entry>
+    <title>乐队散场以后</title>
+    <link href="https://koreyoshie.github.io/koreyoshi-notes/posts/band-rehearsal/" rel="alternate" type="text/html"/>
+    <id>https://koreyoshie.github.io/koreyoshi-notes/posts/band-rehearsal/</id>
+    <published>2026-12-08T00:00:00.000Z</published>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <summary>从 MyGO!!!!!、Ave Mujica 到孤独摇滚，记下那些舞台之外还在继续的声音。</summary>
+    <content type="html"><![CDATA[<p>看《BanG Dream! It’s MyGO!!!!!》和《Ave Mujica》时，我最想留下的是排练室里那些没有被演奏盖住的声音。若叶睦常让我把注意力放在停顿上。有人弹得很稳，话却说得很轻，这种差异本身就值得看。</p>
+<p>《孤独摇滚！》也在写舞台与日常之间的落差，却会用很突兀的镜头和节奏把紧张放大。两种方式都让我好奇排练现场怎样被拍出来。一个近景是该留给手指、琴弦，还是留给没跟上拍子时的反应？</p>
+<p>动画之外，喊停的声音、绕起来的琴线、收进箱子里的效果器，也是我喜欢的乐队场景。这个站把自己画在这样的傍晚里。</p>]]></content>
+    <author><name>Koreyoshi</name></author>
+    <category term="乐队与影像"/>
+  </entry>
+  <entry>
+    <title>把行程空出一页</title>
+    <link href="https://koreyoshie.github.io/koreyoshi-notes/posts/between-stations/" rel="alternate" type="text/html"/>
+    <id>https://koreyoshie.github.io/koreyoshi-notes/posts/between-stations/</id>
+    <published>2026-12-08T00:00:00.000Z</published>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <summary>从摇曳露营到新海诚与诺兰，想想旅途中哪些画面值得停一停。</summary>
+    <content type="html"><![CDATA[<p>《摇曳露营△》里，搭好东西以后留出一点时间听水声，就像是行程的一部分。旅行、露营、徒步和骑行都很适合这样的空白。把水、照明和返程的余量准备好，之后可以留点时间给路边。</p>
+<p>新海诚的场景让我习惯先看天空和反光，诺兰的电影让我注意一个场面怎样排布同时发生的动作。它们也能变成一个旅行练习：先找亮度，决定照片里哪些细节要留下，再把相机收起来，看一会儿光是怎么走过去的。</p>]]></content>
+    <author><name>Koreyoshi</name></author>
+    <category term="随笔"/>
+  </entry>
+  <entry>
+    <title>一条弯，反复练</title>
+    <link href="https://koreyoshie.github.io/koreyoshi-notes/posts/braking-points/" rel="alternate" type="text/html"/>
+    <id>https://koreyoshie.github.io/koreyoshi-notes/posts/braking-points/</id>
+    <published>2026-12-08T00:00:00.000Z</published>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <summary>关于纽北、Porsche 911 GT3 / RS 和用 iRacing 找刹车参照。</summary>
+    <content type="html"><![CDATA[<p>在 iRacing 里，一次只改一个动作比较容易看清楚。用 MOZA R9 练习时，我会先选一个固定刹车参照，再看松开刹车的速度有没有把入弯节奏带走。纽北的起伏很容易把视线从远处拉回车头，于是同一个参照点在连续几圈里就特别重要。</p>
+<p>我喜欢 Porsche 911 GT3 和 GT3 RS，也喜欢看 Max Verstappen 处理脏空气下的跟车。前者让我注意车身在载荷变化时的姿态，后者让我关心人在车阵里从哪里获得信息。桌上的 1:64 模型有另一种用途，可以从低一点的角度把车当作摄影主体。</p>
+<p>这些是模拟器与观赛笔记。练习的目标是找到可以复现的动作。</p>]]></content>
+    <author><name>Koreyoshi</name></author>
+    <category term="赛道"/>
+  </entry>
+  <entry>
+    <title>拼装台和游戏存档</title>
+    <link href="https://koreyoshie.github.io/koreyoshi-notes/posts/building-and-playing/" rel="alternate" type="text/html"/>
+    <id>https://koreyoshie.github.io/koreyoshi-notes/posts/building-and-playing/</id>
+    <published>2026-12-08T00:00:00.000Z</published>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <summary>高达、PC 装机，以及一些值得慢慢弄懂的游戏。</summary>
+    <content type="html"><![CDATA[<p>宇宙世纪的高达常让我看机体与环境的比例，巴巴托斯则让我盯着裸露骨架。拼装时，把水口修干净、按顺序处理活动关节，是最能留下耐心的地方。装电脑时的耐心在另一些细节里，比如理好风道以后再动风扇曲线，出问题时先回到可运行的最小配置。</p>
+<p>CS2 里看 donk 的视角，值得暂停的经常是交火之前的那一下移动。Apex 会让注意力跑到小队的位置与撤退路线。Elden Ring 让我慢下来记地标，Horizon 则适合停住看看环境怎样把路径藏进山体与光里。</p>
+<p>这些东西在收藏架上放在一起，因为把它们弄懂的过程比列规格有意思。</p>]]></content>
+    <author><name>Koreyoshi</name></author>
+    <category term="动手与游戏"/>
+  </entry>
+  <entry>
+    <title>把窗光留在相纸上</title>
+    <link href="https://koreyoshie.github.io/koreyoshi-notes/posts/daylight-notes/" rel="alternate" type="text/html"/>
+    <id>https://koreyoshie.github.io/koreyoshi-notes/posts/daylight-notes/</id>
+    <published>2026-12-08T00:00:00.000Z</published>
+    <updated>2026-12-08T00:00:00.000Z</updated>
+    <summary>Nikon Zf、Canon AE-1 和 Mamiya RB67，让我思考三种取景的速度。</summary>
+    <content type="html"><![CDATA[<p>我喜欢自然光里略带暖色的照片。找一面白墙作参照，看窗框阴影的边缘，再决定让画面偏冷，还是留住太阳照进屋里的颜色。</p>
+<p>Nikon Zf 适合随走随拍，也适合直接比较两张不同曝光。Canon AE-1 的光学取景器让注意力回到边框和快门。Mamiya RB67 的腰平取景则把速度放慢：从上往下看时，人会有机会重新考虑画面四角，尤其那些平时一瞥而过的东西。</p>
+<p>下次想试一个简单练习：固定构图拍三张，朝窗光移动一步，再拍三张。之后对照高光和背景颜色，看看一步距离能改变多少。</p>]]></content>
+    <author><name>Koreyoshi</name></author>
+    <category term="摄影"/>
+  </entry>
+</feed>

@@ -1,0 +1,1 @@
+import"./translation.DtDk2KFW.js";import"./config.DhnmW8kn.js";import"./date-utils.D4iwtqf8.js";function i(r,e){return r.replace(/^\/|\/$/g,"").toLowerCase()===e.replace(/^\/|\/$/g,"").toLowerCase()}function o(...r){return r.join("/").replace(/\/+/g,"/")}function p(r){return o("","/koreyoshi-notes/",r)}export{p as n,i as t};
